@@ -1,0 +1,6 @@
+:HL["/nobleserve-signal/_next/static/chunks/3wjw0gwtknrfv.css","style"]
+:HL["/nobleserve-signal/_next/static/media/instrument_serif_latin_400_italic-s.p.1bk2-9tco4m7m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/nobleserve-signal/_next/static/media/manrope_latin_wght_normal-s.p.3mbsihvb8fg7z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"d","k":"contact","s":["fonts","icon.png"]},"h":131168,"c":"$Q2"}]]
+0:{"b":"RHVxf4EVnmpIZGpefi99U","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
